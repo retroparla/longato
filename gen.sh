@@ -1,9 +1,9 @@
 #!/usr/bin/bash
 
-# PALETA="17,26,16,11,6,24,9,25,4,3,15,18,1,20,13,0"
+PALETA="17,26,24,15,16,1,2,3,4,5,6,7,8,9,10,0"
 
-# # Genera el asm correspondiente a los sprites de Alvaro y Laura
-# img2cpc -fwp $PALETA -of asm -m 0 -o src/gJugadores -abn -bn Jugador -nt -h 16 -w 8 data/jugadores.png
+# Genera el asm correspondiente a los sprites de Alvaro y Laura
+img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 16 -w 8 data/tiles.png
 
 # # Genera el asm correspondiente a los enemigos
 # img2cpc -fwp $PALETA -of asm -m 0 -o src/gEnemigos -abn -bn Enemigo -nt -h 16 -w 8 data/enemigos.png
