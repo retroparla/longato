@@ -9,6 +9,9 @@ TABLA_SCANLINES DS LINEAS_POR_PANTALLA*2 ; Direcciones de inicio de cada linea d
 
 MAPA_TECLADO DS 10   ; Estado de todas las teclas del teclado
 
+; Direcciones de la memoria de video de cada una de las 6 filas de tiles
+TABLA_TILES    DB #C000, #C140, #C280, #C3C0, #C500, #C640
+
 ORG #7F00   ; Alineamos la tabla de mascaras a 256 bytes para acelerar la busqueda
                ;    0    1    2    3    4    5    6    7    8    9    A    B    C    D    E    F
 TABLA_MASCARAS DB #FF, #AA, #55, #00, #AA, #AA, #00, #00, #55, #00, #55, #00, #00, #00, #00, #00   ; 0

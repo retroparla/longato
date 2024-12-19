@@ -19,11 +19,16 @@ InicioCodigo:
    ld A, 0  
    call ModoPantalla
 
+   ; El color del borde debe coincidir con el fondo de pantalla
    ld A, #FC   ; Verde   
    call LimpiaPantalla
 
    ld A, COLOR_SEA_GREEN
    call ColorBorde
+
+   ; Pinta los tiles de la pantalla
+   ld DE, Pantalla1
+   call PintaPantalla
 
    ; Pînta los sprites
    ld HL, &C000
@@ -46,6 +51,11 @@ InicioCodigo:
    ld A, 32
    call PintaBloque16  
 
+
+
+
+
+
 IniciaJuego:
 
 
@@ -67,3 +77,4 @@ INCLUDE "graficos.asm"
 INCLUDE "interrupciones.asm"
 INCLUDE "variables.asm"
 INCLUDE "gTiles.asm"
+INCLUDE "pantallas.asm"

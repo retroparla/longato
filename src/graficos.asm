@@ -276,56 +276,6 @@ PintaBloque8_SiguienteLinea
          jp NZ, PintaBloque8
          ret   
 
-; ***********************************************************
-; PintaBloque8Doble: pinta un bloque de 8 pixels de ancho
-; duplicando cada pixel en horizontal y vertical
-; HL: destino en memoria de video
-; DE: origen del sprite
-; A: altura del bloque (8 para tiles, 16 para sprites)
-; Modifica: DE, BC, HL, A
-; ***********************************************************
-; PintaBloque8Doble:
-;          push AF     ; Guarda el contador de lineas
-;          push DE     ; Guarda el inicio de la linea del sprite para pintarla dos veces
-;          ex DE, HL   ; HL origen del sprite, DE destino en pantalla
-;          ld B, 8
-; PintaBloque8Doble_Linea1:
-;          ld A, (HL)
-;          ld (DE), A
-;          inc DE
-;          ld (DE), A
-;          inc DE
-;          inc HL
-;          djnz PintaBloque8Doble_Linea1
-;          ld BC, #7F0 ; Primer pixel de la siguiente linea (#800 - 2*4 bytes) 
-;          ex DE, HL   ; Ahora, destino en memoria de video en HL
-;          add HL, BC
-;          jp NC, PintaBloque8Doble_DuplicaLinea
-;          ld BC, #C050
-;          add HL, BC
-; PintaBloque8Doble_DuplicaLinea:
-;          pop DE      ; Recupera el inicio de la linea (en el sprite)
-;          ex DE, HL   ; HL origen del sprite, DE destino en pantalla
-;          ld B, 8
-; PintaBloque8Doble_Linea2:
-;          ld A, (HL)
-;          ld (DE), A
-;          inc DE
-;          ld (DE), A
-;          inc DE
-;          inc HL
-;          djnz PintaBloque8Doble_Linea2
-;          ld BC, #7F0 ; Primer pixel de la siguiente linea (#800 - 2*4 bytes) 
-;          ex DE, HL   ; Ahora, destino en memoria de video en HL
-;          add HL, BC
-;          jp NC, PintaBloque8Doble_SiguienteLinea
-;          ld BC, #C050
-;          add HL, BC
-; PintaBloque8Doble_SiguienteLinea
-;          pop AF      ; Recupera el contador de lineas
-;          dec A
-;          jp NZ, PintaBloque8Doble
-;          ret   
 
 
 ; ***********************************************************
@@ -370,23 +320,50 @@ PintaBloque8Doble_SiguienteLinea
 
 
 ; ***********************************************************
-; PintaPantalla: pinta una pantalla completa de 80x200 bytes
-; DE: origen del sprite
+; PintaPantalla: pinta una pantalla completa de 10x6 tiles.
+; Solo se pintan los tiles libres, ya que los ocupados 
+; coinciden con el color del fondo de la pantalla.
+; Antes de llamar a esta rutina se colorea el borde y el fondo
+; de pantalla con el mismo color.
+; DE: origen de la definicion de la pantalla
 ; ***********************************************************
 PintaPantalla:
          ld HL, MEM_VIDEO
-         ld A, 200      ; 200 lineas
-PintaPantalla_Bucle:
-         ex DE, HL      ; HL origen del sprite, DE destino en pantalla
-         ld BC, 80       ; Copiamos los 80 bytes de ancho
-         ldir
-         ld BC, #7B0    ; Primer pixel de la siguiente linea (#800 - 80 bytes) 
-         ex DE, HL      ; Ahora, destino en memoria de video en HL
+         ld C, 6        ; 6 filas por pantalla
+         ld B, 10       ; 10 tiles por fila
+PintaPantalla_BucleFila:
+         ld A, (DE)     ; Carga el valor de la casilla, 0 = libre, 1 = ocupada
+         cp 1           ; Ocupada?
+         jp Z, PintaPantalla_SaltaTile
+         push BC        ; Contador de tiles
+         push DE        ; DE a tabla de tiles, HL a memoria de video
+         push HL
+         ld A, 32       ; Pînta la casilla libre (16x32 pixels)
+         ld DE, Tile_14
+         call PintaBloque16
+         pop HL
+         pop DE
+         pop BC 
+
+PintaPantalla_SaltaTile:
+         push DE         ; Siguiente tile en la misma fila (HL+8)
+         ld DE, 8
+         add HL, DE
+         pop DE                                                               
+         inc DE         ; Siguiente tile en la definicion de pantalla
+         djnz PintaPantalla_BucleFila
+         
+         ld A, C        ; Cambiamos de fila
+         dec A          
+         ld BC, #F0     ; Sumamos F0 a HL para pasar a la siguiente fila
          add HL, BC
-         jp NC, PintaPantalla_SiguienteLinea
-         ld BC, #C050   
-         add HL, BC
-PintaPantalla_SiguienteLinea
-         dec A
-         jp NZ, PintaPantalla_Bucle
-         ret            
+         ld B, 10       ; Reseteamos el contador de tiles por fila
+         ld C, A        ; Hemos completado las seis filas?
+         cp 0  
+         jp NZ, PintaPantalla_BucleFila
+         ret
+
+
+
+
+   
