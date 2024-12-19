@@ -1,9 +1,9 @@
 #!/usr/bin/bash
 
-PALETA="17,26,24,15,16,1,2,3,4,5,6,7,8,9,10,0"
+PALETA="17,26,25,24,15,16,0,19,2,3,4,5,6,7,8,9,10"
 
 # Genera el asm correspondiente a los sprites de Alvaro y Laura
-img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 16 -w 8 data/tiles.png
+img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 32 -w 16 data/tiles.png
 
 # # Genera el asm correspondiente a los enemigos
 # img2cpc -fwp $PALETA -of asm -m 0 -o src/gEnemigos -abn -bn Enemigo -nt -h 16 -w 8 data/enemigos.png
@@ -25,10 +25,10 @@ img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 16 -w 8 dat
 # Ensambla todo
 echo "Ensamblando todo..."
 cd src
-pasmo main.asm ../longcat.bin ../longcat.symbol
+pasmo main.asm ../longato.bin ../longato.symbol
 echo "Creando imagen DSK..."
 cd ..
-iDSK longcat.dsk -n
-iDSK longcat.dsk -i longcat.bin -e 100 -c 100 -t 1
+iDSK longato.dsk -n
+iDSK longato.dsk -i longato.bin -e 100 -c 100 -t 1
 
 echo "¡HECHO!"

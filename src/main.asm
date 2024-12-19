@@ -19,11 +19,32 @@ InicioCodigo:
    ld A, 0  
    call ModoPantalla
 
-   ld A, #C0   ; Negro   
+   ld A, #FC   ; Verde   
    call LimpiaPantalla
 
-   ld A, #54
+   ld A, COLOR_SEA_GREEN
    call ColorBorde
+
+   ; Pînta los sprites
+   ld HL, &C000
+   ld DE, Tile_00
+   ld A, 32
+   call PintaBloque16
+
+   ld HL, &C008
+   ld DE, Tile_01
+   ld A, 32
+   call PintaBloque16   
+
+   ld HL, &C010
+   ld DE, Tile_01
+   ld A, 32
+   call PintaBloque16  
+
+   ld HL, &C018
+   ld DE, Tile_01
+   ld A, 32
+   call PintaBloque16  
 
 IniciaJuego:
 
@@ -45,3 +66,4 @@ Loop:
 INCLUDE "graficos.asm"
 INCLUDE "interrupciones.asm"
 INCLUDE "variables.asm"
+INCLUDE "gTiles.asm"

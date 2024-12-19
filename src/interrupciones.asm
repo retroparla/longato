@@ -14,8 +14,8 @@ Interrupcion0:
 
 
       
-      ld A, COLOR_BRIGHT_YELLOW
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_YELLOW
+      ; call ColorBorde
 
       
 Interrupcion0_Fin:
@@ -41,8 +41,8 @@ Interrupcion1:
       ld BC, Interrupcion2
       ld (#39), BC
 
-      ld A, COLOR_BRIGHT_RED
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_RED
+      ; call ColorBorde
 
 
 
@@ -69,8 +69,8 @@ Interrupcion2:
       ld BC, Interrupcion3
       ld (#39), BC
       
-      ld A, COLOR_BRIGHT_WHITE
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_WHITE
+      ; call ColorBorde
 
 
 Interrupcion2_Fin:
@@ -95,8 +95,8 @@ Interrupcion3:
       ld BC, Interrupcion4
       ld (#39), BC
 
-      ld A, COLOR_BRIGHT_GREEN
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_GREEN
+      ; call ColorBorde
 
 
 Interrupcion3_Fin:
@@ -122,8 +122,8 @@ Interrupcion4:
       ld BC, Interrupcion5
       ld (#39), BC
       
-      ld A, COLOR_BRIGHT_BLUE
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_BLUE
+      ; call ColorBorde
      
 
 Interrupcion4_Fin:
@@ -149,8 +149,8 @@ Interrupcion5:
       ld BC, Interrupcion0
       ld (#39), BC
 
-      ld A, COLOR_BRIGHT_MAGENTA
-      call ColorBorde
+      ; ld A, COLOR_BRIGHT_MAGENTA
+      ; call ColorBorde
 
        
 
