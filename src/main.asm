@@ -27,34 +27,17 @@ InicioCodigo:
    call ColorBorde
 
    ; Pinta los tiles de la pantalla
-   ld DE, Pantalla1
+   ld DE, (PANTALLA)
    call PintaPantalla
 
-   ; Pînta los sprites
-   ld HL, &C000
-   ld DE, Gato_0
-   ld A, 32
-   call PintaBloque16
+   ; ; Pinta el gato
+   ; ld D, 1
+   ; ld E, 1
+   ; call PintaGato
 
-   ld HL, &C008
-   ld DE, Gato_1
-   ld A, 32
-   call PintaBloque16   
-
-   ld HL, &C010
-   ld DE, Gato_1
-   ld A, 32
-   call PintaBloque16  
-
-   ld HL, &C018
-   ld DE, Gato_1
-   ld A, 32
-   call PintaBloque16  
-
-
-
-
-
+   ; ld D, 4
+   ; ld E, 5
+   ; call PintaGato
 
 IniciaJuego:
 
@@ -74,6 +57,8 @@ Loop:
 
 
 INCLUDE "graficos.asm"
+INCLUDE "teclado.asm"
+INCLUDE "pantalla.asm"
 INCLUDE "interrupciones.asm"
 INCLUDE "variables.asm"
 INCLUDE "gTiles.asm"

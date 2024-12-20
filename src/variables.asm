@@ -9,9 +9,25 @@ TABLA_SCANLINES DS LINEAS_POR_PANTALLA*2 ; Direcciones de inicio de cada linea d
 
 MAPA_TECLADO DS 10   ; Estado de todas las teclas del teclado
 
+; Estado actual de las teclas pulsadas
+; Bits: (MSB) N/A, ENTER, ESC, FIRE, RIGHT, LEFT, DOWN, UP (LSB)
+TECLAS_PULSADAS DB 0
+
 ; Direcciones de los tiles del escenario
 TABLA_TILES    DW Tile_0, Tile_1, Tile_2, Tile_3, Tile_4, Tile_5, Tile_6, Tile_7
 
+; Posicion actual del gato
+GATO_Y      DB 4
+GATO_X      DB 6
+; Posicion del gato en el siguiente frame
+GATO_Y_NEXT DB 4
+GATO_X_NEXT DB 6
+
+; Indica si el gato esta parado o esta moviendose (y en que direccion)
+GATO_MUEVE  DB 0  ; DIR_STOP, DIR_UP, DIR_DOWN, DIR_LEFT, DIR_RIGHT
+
+; Puntero a la definicion de la pantalla actual
+PANTALLA    DW Pantalla2
 
 ORG #7F00   ; Alineamos la tabla de mascaras a 256 bytes para acelerar la busqueda
                ;    0    1    2    3    4    5    6    7    8    9    A    B    C    D    E    F

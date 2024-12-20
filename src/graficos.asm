@@ -377,5 +377,67 @@ PintaPantalla_SaltaTile:
 
 
 
+; ***********************************************************
+; PintaCabeza: pinta la cabeza del gato en la posicion (D,E)
+; ***********************************************************
+PintaCabeza:
+         ld HL, #C000   ; Posicion inicial de pantalla
+         ; Calculamos la posicion de memoria de video de la fila 
+         ; sumando #140xfila a la posicion inicial 
+         ld BC, #140
+         ld A, E        ; Coordenada Y
+PintaCabeza_CoordenadaY:         
+         cp 0
+         jp Z, PintaCabeza_CoordenadaX
+         add HL, BC     
+         dec A
+         jr PintaCabeza_CoordenadaY
+PintaCabeza_CoordenadaX:  
+         ; Calculamos el desplazamiento en la fila sumando 8xcolumna
+         ld BC, 8
+         ld A, D
+PintaCabeza_CoordenadaXBucle:
+         cp 0
+         jp Z, PintaCabeza_Fin
+         add HL, BC
+         dec A
+         jr PintaCabeza_CoordenadaXBucle
+PintaCabeza_Fin:
+         ; En HL ya esta calculada la posicion de memoria de video
+         ld A, 32    ; Altura del sprite
+         ld DE, Gato_0  ; Sprite de la cabeza del gato
+         call PintaBloque16
+         ret
 
+; ***********************************************************
+; PintaCuerpo: pinta el cuerpo del gato en la posicion (D,E)
+; ***********************************************************
+PintaCuerpo:
+         ld HL, #C000   ; Posicion inicial de pantalla
+         ; Calculamos la posicion de memoria de video de la fila 
+         ; sumando #140xfila a la posicion inicial 
+         ld BC, #140
+         ld A, E        ; Coordenada Y
+PintaCuerpo_CoordenadaY:         
+         cp 0
+         jp Z, PintaCuerpo_CoordenadaX
+         add HL, BC     
+         dec A
+         jr PintaCuerpo_CoordenadaY
+PintaCuerpo_CoordenadaX:  
+         ; Calculamos el desplazamiento en la fila sumando 8xcolumna
+         ld BC, 8
+         ld A, D
+PintaCuerpo_CoordenadaXBucle:
+         cp 0
+         jp Z, PintaCuerpo_Fin
+         add HL, BC
+         dec A
+         jr PintaCuerpo_CoordenadaXBucle
+PintaCuerpo_Fin:
+         ; En HL ya esta calculada la posicion de memoria de video
+         ld A, 32    ; Altura del sprite
+         ld DE, Gato_7  ; Sprite de la cabeza del gato
+         call PintaBloque16
+         ret
    

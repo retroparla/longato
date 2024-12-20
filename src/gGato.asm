@@ -244,3 +244,38 @@ DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 
+;; Tile Gato_7 - 16x32 pixels, 8x32 bytes.
+Gato_7:
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
+

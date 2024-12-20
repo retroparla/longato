@@ -2,6 +2,10 @@ MEM_VIDEO            EQU #C000
 MEM_VIDEO_TAM        EQU #4000
 LINEAS_POR_PANTALLA  EQU 200
 
+; Dimensiones del tablero
+MAX_FILAS            EQU 6
+MAX_COLUMNAS         EQU 10
+
 ; Colores de la paleta
 COLOR_BLACK          EQU #54
 COLOR_BLUE           EQU #44
@@ -68,3 +72,10 @@ KEY_RIGHT      EQU 3
 KEY_LEFT       EQU 2
 KEY_DOWN       EQU 1
 KEY_UP         EQU 0
+
+; Direcciones del movimiento del gato
+DIR_STOP       EQU 0
+DIR_UP         EQU 1
+DIR_DOWN       EQU 2
+DIR_LEFT       EQU 3
+DIR_RIGHT      EQU 4
