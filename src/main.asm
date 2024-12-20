@@ -32,22 +32,22 @@ InicioCodigo:
 
    ; Pînta los sprites
    ld HL, &C000
-   ld DE, Tile_00
+   ld DE, Gato_0
    ld A, 32
    call PintaBloque16
 
    ld HL, &C008
-   ld DE, Tile_01
+   ld DE, Gato_1
    ld A, 32
    call PintaBloque16   
 
    ld HL, &C010
-   ld DE, Tile_01
+   ld DE, Gato_1
    ld A, 32
    call PintaBloque16  
 
    ld HL, &C018
-   ld DE, Tile_01
+   ld DE, Gato_1
    ld A, 32
    call PintaBloque16  
 
@@ -77,4 +77,5 @@ INCLUDE "graficos.asm"
 INCLUDE "interrupciones.asm"
 INCLUDE "variables.asm"
 INCLUDE "gTiles.asm"
+INCLUDE "gGato.asm"
 INCLUDE "pantallas.asm"

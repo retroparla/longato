@@ -1,251 +1,76 @@
 ;; Data created with Img2CPC - (c) Retroworks - 2007-2017
-;; Tile Tile_00 - 16x32 pixels, 8x32 bytes.
-Tile_00:
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #30, #30, #cc, #cc, #30, #30, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #c0, #3c, #c0, #cc, #cc, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #cc, #cc, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #cc, #cc, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #cc, #cc, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #f0, #f0, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #f0, #f0, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #f0, #f0, #c0, #3c, #c0
-DEFB #c0, #3c, #c0, #f0, #f0, #c0, #3c, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
-DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
+;; Tile Tile_0 - 16x32 pixels, 8x32 bytes.
+Tile_0:
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
+DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 
-;; Tile Tile_01 - 16x32 pixels, 8x32 bytes.
-Tile_01:
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
+;; Tile Tile_1 - 16x32 pixels, 8x32 bytes.
+Tile_1:
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
+DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
 
-;; Tile Tile_02 - 16x32 pixels, 8x32 bytes.
-Tile_02:
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-
-;; Tile Tile_03 - 16x32 pixels, 8x32 bytes.
-Tile_03:
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-
-;; Tile Tile_04 - 16x32 pixels, 8x32 bytes.
-Tile_04:
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-
-;; Tile Tile_05 - 16x32 pixels, 8x32 bytes.
-Tile_05:
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
-
-;; Tile Tile_06 - 16x32 pixels, 8x32 bytes.
-Tile_06:
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
-
-;; Tile Tile_07 - 16x32 pixels, 8x32 bytes.
-Tile_07:
+;; Tile Tile_2 - 16x32 pixels, 8x32 bytes.
+Tile_2:
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
@@ -279,8 +104,8 @@ DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 
-;; Tile Tile_08 - 16x32 pixels, 8x32 bytes.
-Tile_08:
+;; Tile Tile_3 - 16x32 pixels, 8x32 bytes.
+Tile_3:
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
@@ -314,8 +139,8 @@ DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 
-;; Tile Tile_09 - 16x32 pixels, 8x32 bytes.
-Tile_09:
+;; Tile Tile_4 - 16x32 pixels, 8x32 bytes.
+Tile_4:
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
@@ -349,8 +174,8 @@ DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 
-;; Tile Tile_10 - 16x32 pixels, 8x32 bytes.
-Tile_10:
+;; Tile Tile_5 - 16x32 pixels, 8x32 bytes.
+Tile_5:
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #c3
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #c3
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #c3
@@ -384,8 +209,8 @@ DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 
-;; Tile Tile_11 - 16x32 pixels, 8x32 bytes.
-Tile_11:
+;; Tile Tile_6 - 16x32 pixels, 8x32 bytes.
+Tile_6:
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
 DEFB #c3, #c3, #c3, #c3, #c3, #c3, #c3, #c3
@@ -419,8 +244,24 @@ DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 
-;; Tile Tile_12 - 16x32 pixels, 8x32 bytes.
-Tile_12:
+;; Tile Tile_7 - 16x32 pixels, 8x32 bytes.
+Tile_7:
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
+DEFB #f0, #f0, #f0, #f0, #c3, #c3, #c3, #c3
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
@@ -437,125 +278,4 @@ DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
 DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-
-;; Tile Tile_13 - 16x32 pixels, 8x32 bytes.
-Tile_13:
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-
-;; Tile Tile_14 - 16x32 pixels, 8x32 bytes.
-Tile_14:
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-DEFB #f0, #f0, #f0, #f0, #f0, #f0, #f0, #f0
-
-;; Tile Tile_15 - 16x32 pixels, 8x32 bytes.
-Tile_15:
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
-DEFB #fc, #fc, #fc, #fc, #fc, #fc, #fc, #fc
 

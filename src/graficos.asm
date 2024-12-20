@@ -338,8 +338,20 @@ PintaPantalla_BucleFila:
          push BC        ; Contador de tiles
          push DE        ; DE a tabla de tiles, HL a memoria de video
          push HL
-         ld A, 32       ; Pînta la casilla libre (16x32 pixels)
-         ld DE, Tile_14
+         ; Obtenemos el tile a pintar de la lista de tiles
+         ex DE, HL      ; Guardamos HL con la posicion de la memoria de video
+         ld HL, TABLA_TILES   ; HL apunta al inicio de la tabla de tiles
+         ld B, 0
+         ld C, A        ; En BC el numero del tile a pintar
+         add HL, BC
+         add HL, BC     ; Sumamos dos veces para movernos por TABLA_TILE (words)
+         ld C, (HL)     ; Cargamos en BC la direccion del tile (ojo, little endian)
+         inc HL
+         ld B, (HL)
+         ex DE, HL      ; Restauramos HL (DE <-> HL)
+         ld D, B        ; Movemos BC a DE para llamar a PintaBloque16
+         ld E, C 
+         ld A, 32       ; Pînta el tile (16x32 pixels)
          call PintaBloque16
          pop HL
          pop DE
