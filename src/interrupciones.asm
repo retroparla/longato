@@ -15,6 +15,11 @@ Interrupcion0:
       ; ld A, COLOR_BRIGHT_YELLOW
       ; call ColorBorde
 
+      ; Incrementamos el contador de frames
+      ld A, (CONTADOR_FRAMES)
+      inc A
+      ld (CONTADOR_FRAMES), A
+      
       ; Fin de la partida si no quedan huecos en pantalla
       call PantallaCompletada ; A = 1 si pantalla completada
       cp 1
@@ -71,6 +76,11 @@ Interrupcion1:
 
       ; ld A, COLOR_BRIGHT_RED
       ; call ColorBorde
+
+      ; Solo actualizamos cada dos frames (25Hz)
+      ld A, (CONTADOR_FRAMES)
+      bit 0, A
+      jr Z, Interrupcion1_Fin      
 
       ; Si el gato se esta moviendo, ignoramos el teclado
       ld A, (GATO_MUEVE_NEXT)
@@ -136,6 +146,11 @@ Interrupcion2:
       
       ; ld A, COLOR_BRIGHT_WHITE
       ; call ColorBorde
+
+      ; Solo actualizamos cada dos frames (25Hz)
+      ld A, (CONTADOR_FRAMES)
+      bit 0, A
+      jp Z, Interrupcion2_Fin          
 
       ; Actualizamos las coordenadas del gato si esta moviendose
 
@@ -296,6 +311,11 @@ Interrupcion5:
 
       ; ld A, COLOR_BRIGHT_MAGENTA
       ; call ColorBorde
+
+      ; Solo actualizamos cada dos frames (25Hz)
+      ld A, (CONTADOR_FRAMES)
+      bit 0, A
+      jr Z, Interrupcion5_Fin          
 
       ; Pintamos el cuerpo del gato
       ld DE, (GATO_Y)        ; GATO_Y en E, GATO_X en D
