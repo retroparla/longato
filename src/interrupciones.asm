@@ -19,6 +19,11 @@ Interrupcion0:
       ld A, (CONTADOR_FRAMES)
       inc A
       ld (CONTADOR_FRAMES), A
+
+      ; Solo actualizamos cada dos frames (25Hz)
+      ld A, (CONTADOR_FRAMES)
+      bit 0, A
+      jp Z, Interrupcion1_Fin         
       
       ; Fin de la partida si no quedan huecos en pantalla
       call PantallaCompletada ; A = 1 si pantalla completada
@@ -92,12 +97,22 @@ Interrupcion1:
       ld HL, TECLAS_PULSADAS
       ld D, (HL)
 
+      ; Si sigue pulsada la misma tecla, ignorarla
+      ; para evitar que en el cambio de pantallas
+      ; siga pulsada y se mueva el gato.
+      ld A, (TECLA_PULSADA)
+      cp 0
+      jr Z, Interrupcion1_CompruebaTeclas ; No habia tecla pulsada antes
+      cp D
+      jr Z, Interrupcion1_Fin ; Sigue pulsada la misma tecla, fin
+
+Interrupcion1_CompruebaTeclas:
       ; Derecha?
       bit KEY_RIGHT, D
       jr Z, Interrupcion1_CompruebaIzquierda
       ld A, DIR_RIGHT
       ld (GATO_MUEVE_NEXT), A
-      jr Interrupcion1_Fin
+      jr Interrupcion1_GuardaTecla
 
 Interrupcion1_CompruebaIzquierda:
       ; Izquierda?
@@ -105,7 +120,7 @@ Interrupcion1_CompruebaIzquierda:
       jr Z, Interrupcion1_CompruebaArriba
       ld A, DIR_LEFT
       ld (GATO_MUEVE_NEXT), A
-      jr Interrupcion1_Fin
+      jr Interrupcion1_GuardaTecla
 
 Interrupcion1_CompruebaArriba:
       ; Arriba?
@@ -113,16 +128,23 @@ Interrupcion1_CompruebaArriba:
       jr Z, Interrupcion1_CompruebaAbajo
       ld A, DIR_UP
       ld (GATO_MUEVE_NEXT), A
-      jr Interrupcion1_Fin
+      jr Interrupcion1_GuardaTecla
 
 Interrupcion1_CompruebaAbajo:
       ; Abajo?
       bit KEY_DOWN, D
-      jr Z, Interrupcion1_Fin
+      jr Z, Interrupcion1_GuardaTecla
       ld A, DIR_DOWN
       ld (GATO_MUEVE_NEXT), A
 
-Interrupcion1_Fin:
+Interrupcion1_GuardaTecla:
+
+      ; Guardar la tecla pulsada antes de salir
+      ld A, D
+      ld (TECLA_PULSADA), A
+
+Interrupcion1_Fin:      
+
       pop AF
       pop BC
       pop DE

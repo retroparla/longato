@@ -45,6 +45,9 @@ PANTALLA_BUFFER DS MAX_COLUMNAS*MAX_FILAS
 ; Contador de frames para reducir la velocidad a 25Hz
 CONTADOR_FRAMES DB 0
 
+; 0 si no hay tecla pulsada, 1 si hay tecla pulsada
+TECLA_PULSADA DB 0
+
 ORG #7F00   ; Alineamos la tabla de mascaras a 256 bytes para acelerar la busqueda
                ;    0    1    2    3    4    5    6    7    8    9    A    B    C    D    E    F
 TABLA_MASCARAS DB #FF, #AA, #55, #00, #AA, #AA, #00, #00, #55, #00, #55, #00, #00, #00, #00, #00   ; 0
