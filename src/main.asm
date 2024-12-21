@@ -19,29 +19,50 @@ InicioCodigo:
    ld A, 0  
    call ModoPantalla
 
+   ; Primera pantalla
+   ld A, 0
+   ld (PANTALLA_NUM), A
+   ; Puntero a la primera pantalla de la lista
+   ld HL, (LISTA_PANTALLAS)
+   ld (PANTALLA), HL   
+   
+IniciaJuego:
+
+   di
    ; El color del borde debe coincidir con el fondo de pantalla
    ld A, #FC   ; Verde   
    call LimpiaPantalla
-
    ld A, COLOR_SEA_GREEN
    call ColorBorde
 
-   ; Pinta los tiles de la pantalla
+   ; Pinta la pantalla actual y la copia en el buffer
    ld DE, (PANTALLA)
    call PintaPantalla
+   ld HL, (PANTALLA)
+   call CopiaPantalla
 
-   ; ; Pinta el gato
-   ; ld D, 1
-   ; ld E, 1
-   ; call PintaGato
+   ; Posicion inicial del gato en esta pantalla
+   ; (ultimos dos bytes de la definicion de pantalla)
+   ld HL, (PANTALLA)
+   ld BC, MAX_COLUMNAS*MAX_FILAS
+   add HL, BC
+   ld A, (HL)
+   ld (GATO_X), A
+   ld (GATO_X_NEXT), A
+   inc HL
+   ld A, (HL)
+   ld (GATO_Y), A
+   ld (GATO_Y_NEXT), A
 
-   ; ld D, 4
-   ; ld E, 5
-   ; call PintaGato
+   ; Resetea movimiento
+   ld A, DIR_STOP
+   ld (GATO_MUEVE), A
+   ld (GATO_MUEVE_NEXT), A
 
-IniciaJuego:
-
-
+   ; Resetea flag de game over
+   ld A, 0
+   ld (GAME_OVER), A
+   
    ; Instalamos nuestra rutina de servicio de interrupciones
    ; justo después del VSync
    di 
@@ -53,7 +74,37 @@ IniciaJuego:
    ei    ; Restaura interrupciones
 
 Loop: 
-   jp NZ, Loop
+   ; Reinicia pantalla?
+   ld A, (GAME_OVER)    ; Reiniciar pantalla
+   cp 1
+   jr Z, IniciaJuego
+   cp 2
+   jr Z, Loop_AvanzaPantalla
+   jr Loop
+
+Loop_AvanzaPantalla:
+
+   ; Incrementa el numero de pantalla
+   ld A, (PANTALLA_NUM)
+   inc A
+   ld (PANTALLA_NUM), A
+
+   ; Carga la siguiente pantalla de la lista
+   ld HL, LISTA_PANTALLAS
+   ld B, 0
+   ld C, A
+   add HL, BC  ; Sumamos dos veces porque son punteros (word)
+   add HL, BC
+   ld E, (HL)  ; Ojo, little endian
+   inc HL
+   ld D, (HL)
+   ld (PANTALLA), DE
+
+   ; Resetear flag de GAME OVER
+   ld A, 0
+   ld (GAME_OVER), A
+
+   jr IniciaJuego
 
 
 INCLUDE "graficos.asm"

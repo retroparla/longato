@@ -17,17 +17,30 @@ TECLAS_PULSADAS DB 0
 TABLA_TILES    DW Tile_0, Tile_1, Tile_2, Tile_3, Tile_4, Tile_5, Tile_6, Tile_7
 
 ; Posicion actual del gato
-GATO_Y      DB 4
-GATO_X      DB 6
+GATO_Y      DB 2
+GATO_X      DB 3
 ; Posicion del gato en el siguiente frame
-GATO_Y_NEXT DB 4
-GATO_X_NEXT DB 6
+GATO_Y_NEXT DB 2
+GATO_X_NEXT DB 3
 
 ; Indica si el gato esta parado o esta moviendose (y en que direccion)
 GATO_MUEVE  DB 0  ; DIR_STOP, DIR_UP, DIR_DOWN, DIR_LEFT, DIR_RIGHT
+GATO_MUEVE_NEXT   DB 0
+
+; 1 si el gato esta bloqueado y debemos reiniciar la pantalla, 0 en otro caso
+GAME_OVER   DB 0
 
 ; Puntero a la definicion de la pantalla actual
-PANTALLA    DW Pantalla2
+PANTALLA    DW Pantalla1
+
+; Lista de punteros a las pantalla
+LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantalla6, Pantalla7
+
+; Numero de pantalla actual
+PANTALLA_NUM   DB 0
+
+; Buffer donde se copia la pantalla actual para ir modificandola segun avanza el gato
+PANTALLA_BUFFER DS MAX_COLUMNAS*MAX_FILAS
 
 ORG #7F00   ; Alineamos la tabla de mascaras a 256 bytes para acelerar la busqueda
                ;    0    1    2    3    4    5    6    7    8    9    A    B    C    D    E    F

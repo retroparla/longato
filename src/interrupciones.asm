@@ -1,5 +1,5 @@
 ; ***********************************************************
-; Interrupcion 0: 
+; Interrupcion 0: comprueba fin de partida
 ; ***********************************************************
 
 Interrupcion0:
@@ -11,11 +11,39 @@ Interrupcion0:
       ; Prepara la siguiente interrupcion
       ld BC, Interrupcion1
       ld (#39), BC
-
-
       
       ; ld A, COLOR_BRIGHT_YELLOW
       ; call ColorBorde
+
+      ; Fin de la partida si no quedan huecos en pantalla
+      call PantallaCompletada ; A = 1 si pantalla completada
+      cp 1
+      jr NZ, Interrupcion0_CompruebaBloqueo
+
+      ; Fin de partida
+      ld A, COLOR_BRIGHT_WHITE
+      call ColorBorde     
+
+      ; Flag GAME OVER = 2
+      ld A, 2
+      ld (GAME_OVER), A
+
+      jr Interrupcion0_Fin
+
+Interrupcion0_CompruebaBloqueo:
+      ; Si despues del ultimo movimiento estamos bloqueados,
+      ; perdemos y reiniciamos la pantalla
+      call Bloqueado          ; A = 1 si no hay movimientos posibles
+      cp 1
+      jr NZ, Interrupcion0_Fin
+
+      ; Fin de partida
+      ld A, COLOR_BRIGHT_RED
+      call ColorBorde      
+
+      ; Flag GAME OVER = 1
+      ld A, 1
+      ld (GAME_OVER), A
 
       
 Interrupcion0_Fin:
@@ -45,7 +73,7 @@ Interrupcion1:
       ; call ColorBorde
 
       ; Si el gato se esta moviendo, ignoramos el teclado
-      ld A, (GATO_MUEVE)
+      ld A, (GATO_MUEVE_NEXT)
       cp DIR_STOP
       jr NZ, Interrupcion1_Fin
 
@@ -58,7 +86,7 @@ Interrupcion1:
       bit KEY_RIGHT, D
       jr Z, Interrupcion1_CompruebaIzquierda
       ld A, DIR_RIGHT
-      ld (GATO_MUEVE), A
+      ld (GATO_MUEVE_NEXT), A
       jr Interrupcion1_Fin
 
 Interrupcion1_CompruebaIzquierda:
@@ -66,7 +94,7 @@ Interrupcion1_CompruebaIzquierda:
       bit KEY_LEFT, D
       jr Z, Interrupcion1_CompruebaArriba
       ld A, DIR_LEFT
-      ld (GATO_MUEVE), A
+      ld (GATO_MUEVE_NEXT), A
       jr Interrupcion1_Fin
 
 Interrupcion1_CompruebaArriba:
@@ -74,7 +102,7 @@ Interrupcion1_CompruebaArriba:
       bit KEY_UP, D
       jr Z, Interrupcion1_CompruebaAbajo
       ld A, DIR_UP
-      ld (GATO_MUEVE), A
+      ld (GATO_MUEVE_NEXT), A
       jr Interrupcion1_Fin
 
 Interrupcion1_CompruebaAbajo:
@@ -82,7 +110,7 @@ Interrupcion1_CompruebaAbajo:
       bit KEY_DOWN, D
       jr Z, Interrupcion1_Fin
       ld A, DIR_DOWN
-      ld (GATO_MUEVE), A
+      ld (GATO_MUEVE_NEXT), A
 
 Interrupcion1_Fin:
       pop AF
@@ -111,7 +139,7 @@ Interrupcion2:
 
       ; Actualizamos las coordenadas del gato si esta moviendose
 
-      ld A, (GATO_MUEVE)
+      ld A, (GATO_MUEVE_NEXT)
       cp DIR_STOP       ; Gato parado?
       jr Z, Interrupcion2_Fin
       cp DIR_RIGHT      ; Moviendose a la derecha?
@@ -181,12 +209,12 @@ Interrupcion2_MueveAbajo:
       jr Interrupcion2_Fin
 Interrupcion2_Stop:     ; El gato no puede moverse mas
       ld A, DIR_STOP
-      ld (GATO_MUEVE), A
+      ld (GATO_MUEVE_NEXT), A
 Interrupcion2_Fin:
       ; Marcamos como ocupada la casilla por donde se 
       ; esta moviendo el gato, para que asi
       ; pueda chocar contra si mismo
-      ld DE, (GATO_Y)        ; GATO_Y en E, GATO_X en D
+      ld DE, (GATO_Y_NEXT)        ; GATO_Y en E, GATO_X en D
       ld A, 1
       call PonBloqueXY
 
@@ -282,6 +310,14 @@ Interrupcion5:
       ld (GATO_X), A
       ld A, (GATO_Y_NEXT)
       ld (GATO_Y), A
+
+      ; Guardamos la ultima direccion (si no es stop)
+      ; para poder pintar correctamente los cambios
+      ; de direccion en PintaCuerpo
+      ld A, (GATO_MUEVE_NEXT)
+      cp 0
+      jr Z, Interrupcion5_Fin
+      ld (GATO_MUEVE), A
 
 Interrupcion5_Fin:
 
