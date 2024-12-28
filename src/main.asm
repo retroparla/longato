@@ -19,12 +19,17 @@ InicioCodigo:
    ld A, 0  
    call ModoPantalla
 
-   ; Primera pantalla
+   ; Primera pantalla 
    ld A, 0
    ld (PANTALLA_NUM), A
+
    ; Puntero a la primera pantalla de la lista
    ld HL, (LISTA_PANTALLAS)
    ld (PANTALLA), HL   
+
+   ; Marcador de numero de pantalla (en BCD)
+   ld A, 1
+   ld (PANTALLA_NUM_BCD), A
    
 IniciaJuego:
 
@@ -40,6 +45,9 @@ IniciaJuego:
    call PintaPantalla
    ld HL, (PANTALLA)
    call CopiaPantalla
+
+   ; Pinta el indicador del numero de pantalla
+   call PintaMarcador
 
    ; Posicion inicial del gato en esta pantalla
    ; (ultimos dos bytes de la definicion de pantalla)
@@ -84,6 +92,12 @@ Loop:
 
 Loop_AvanzaPantalla:
 
+   ; Incrementa el marcador
+   ld A, (PANTALLA_NUM_BCD)
+   add A, 1
+   daa
+   ld (PANTALLA_NUM_BCD), A
+
    ; Incrementa el numero de pantalla
    ld A, (PANTALLA_NUM)
    inc A
@@ -104,14 +118,16 @@ Loop_AvanzaPantalla:
    ld A, 0
    ld (GAME_OVER), A
 
-   jr IniciaJuego
+   jp IniciaJuego
 
 
 INCLUDE "graficos.asm"
 INCLUDE "teclado.asm"
 INCLUDE "pantalla.asm"
+INCLUDE "marcador.asm"
 INCLUDE "interrupciones.asm"
 INCLUDE "variables.asm"
 INCLUDE "gTiles.asm"
 INCLUDE "gGato.asm"
+INCLUDE "gNumeros.asm"
 INCLUDE "pantallas.asm"

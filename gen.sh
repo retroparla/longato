@@ -6,6 +6,9 @@ PALETA="17,26,25,24,15,16,0,19,2,3,4,5,6,7,8,9,10"
 img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 32 -w 16 data/tiles.png
 img2cpc -fwp $PALETA -of asm -m 0 -o src/gGato -abn -bn Gato -nt -h 32 -w 16 data/gato.png
 
+# # Genera el asm correspondiente a la fuente para letras y numeros
+img2cpc -fwp $PALETA -of asm -m 0 -o src/gNumeros -abn -bn Numero -h 16 -w 8 data/numeros.png
+
 # # Genera el asm correspondiente a los enemigos
 # img2cpc -fwp $PALETA -of asm -m 0 -o src/gEnemigos -abn -bn Enemigo -nt -h 16 -w 8 data/enemigos.png
 
@@ -18,8 +21,6 @@ img2cpc -fwp $PALETA -of asm -m 0 -o src/gGato -abn -bn Gato -nt -h 32 -w 16 dat
 # # Genera el asm correspondiente al resto de objetos que pueden aparecer
 # img2cpc -fwp $PALETA -of asm -m 0 -o src/gObjetos -abn -bn Objeto -h 8 -w 8 data/objetos.png
 
-# # Genera el asm correspondiente a la fuente para letras y numeros
-# img2cpc -fwp $PALETA -of asm -m 0 -o src/gFuente -abn -bn Fuente -h 8 -w 8 data/fuente.png
 
 
 

@@ -37,7 +37,10 @@ PANTALLA    DW Pantalla1
 LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantalla6, Pantalla7
 
 ; Numero de pantalla actual
-PANTALLA_NUM   DB 0
+PANTALLA_NUM      DB 0
+
+; Numero de pantalla actual en BCD (para el marcador)
+PANTALLA_NUM_BCD  DB 0
 
 ; Buffer donde se copia la pantalla actual para ir modificandola segun avanza el gato
 PANTALLA_BUFFER DS MAX_COLUMNAS*MAX_FILAS

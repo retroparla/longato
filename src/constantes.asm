@@ -79,3 +79,6 @@ DIR_UP         EQU 1
 DIR_DOWN       EQU 2
 DIR_LEFT       EQU 3
 DIR_RIGHT      EQU 4
+
+; Posicion del indicador de numero de pantalla
+POSICION_NUMERO_PANTALLA   EQU #C000
