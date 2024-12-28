@@ -34,11 +34,9 @@ InicioCodigo:
 IniciaJuego:
 
    di
-   ; El color del borde debe coincidir con el fondo de pantalla
-   ld A, #FC   ; Verde   
-   call LimpiaPantalla
-   ld A, COLOR_SEA_GREEN
-   call ColorBorde
+
+   ; El color del fondo depende del numero de la pantalla
+   call ColorFondo
 
    ; Pinta la pantalla actual y la copia en el buffer
    ld DE, (PANTALLA)

@@ -399,14 +399,35 @@ PintaCabeza_CoordenadaX:
          ld A, D
 PintaCabeza_CoordenadaXBucle:
          cp 0
-         jp Z, PintaCabeza_Fin
+         jp Z, PintaCabeza_Parpadeo
          add HL, BC
          dec A
          jr PintaCabeza_CoordenadaXBucle
-PintaCabeza_Fin:
+PintaCabeza_Parpadeo:
          ; En HL ya esta calculada la posicion de memoria de video
-         ld A, 32    ; Altura del sprite
-         ld DE, Gato_0  ; Sprite de la cabeza del gato
+         ; Hacemos parpadear al gato segun CONTADOR_FRAMES
+         ; Gato_0 : CONTADOR_FRAMES < 242
+         ; Gato_7 : CONTADOR_FRAMES < 246
+         ; Gato_8 : CONTADOR_FRAMES < 250
+         ; Gato_7 : CONTADOR_FRAMES < 254
+         ld A, (CONTADOR_FRAMES)
+         cp 242
+         jr C, PintaCabeza_OjosAbiertos
+         cp 246
+         jr C, PintaCabeza_OjosSemiAbiertos
+         cp 250
+         jr C, PintaCabeza_OjosCerrados
+PintaCabeza_OjosSemiAbiertos:         
+         ld DE, Gato_7
+         jr PintaCabeza_Fin 
+PintaCabeza_OjosCerrados:
+         ld DE, Gato_8
+         jr PintaCabeza_Fin
+PintaCabeza_OjosAbiertos:
+         ld DE, Gato_0
+         jr PintaCabeza_Fin
+PintaCabeza_Fin:
+         ld A, 32    ; Altura del sprite de la cabeza
          call PintaBloque16
          ret
 
@@ -552,3 +573,27 @@ PintaCuerpo_Fin:
          call PintaBloque16
          ret
    
+; ***********************************************************
+; ColorFondo: establece el fondo de pantalla segun el 
+; numero de la pantalla actual sobre la lista COLORES_FONDO. 
+; Borra la pantalla y pone el borde en el mismo color.
+; ***********************************************************
+ColorFondo:
+         ; Sacamos el color del fondo de la lista COLORES_FONDO
+         ; usando los 3 bits menos significativos de PANTALLA_NUM
+         ld A, (PANTALLA_NUM)
+         and %00000111
+         ld HL, COLORES_FONDO
+         ld D, 0
+         ld E, A     ; Sumamos el indice (PANTALLA_NUM % 8)
+         add HL, DE 
+         ld D, 8  ; Usamos el pen 8 para el fondo
+         ld A, (HL)  ; Color seleccionado en A
+         ld E, A
+         call ColorPaleta
+         ; El color del borde debe coincidir con el fondo de pantalla
+         call ColorBorde
+         ; Borramos la pantalla con el color de fondo
+         ld A, #03     
+         call LimpiaPantalla
+         ret
