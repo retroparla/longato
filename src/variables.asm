@@ -42,7 +42,8 @@ GAME_OVER   DB 0
 PANTALLA    DW Pantalla1
 
 ; Lista de punteros a las pantalla
-LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantalla6, Pantalla7
+LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantalla6, Pantalla7, Pantalla8, Pantalla9, Pantalla10
+                DW Pantalla11, Pantalla12, Pantalla13, Pantalla14, Pantalla15, Pantalla16, Pantalla17, Pantalla18, Pantalla19, Pantalla20
 
 ; Numero de pantalla actual
 PANTALLA_NUM      DB 0
