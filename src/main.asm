@@ -5,7 +5,7 @@ INCLUDE "constantes.asm"
 InicioCodigo:
    di ; Deshabilita interrupciones y el firmware del CPC
 
-   ld SP, TABLA_MASCARAS      ; Pila debajo de la tabla de mascaras
+   ld SP, #7F00       ; Pila 
    ld BC, #C9FB      ; 0038 EI + RET
    ld (#38), BC
  
@@ -13,8 +13,6 @@ InicioCodigo:
    ld HL, PALETA
    ld B, 16
    call ColoresPaleta
-
-   call TablaScanlines
 
    ld A, 0  
    call ModoPantalla
