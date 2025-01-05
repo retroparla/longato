@@ -46,6 +46,8 @@ LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantal
                 DW Pantalla11, Pantalla12, Pantalla13, Pantalla14, Pantalla15, Pantalla16, Pantalla17, Pantalla18, Pantalla19, Pantalla20
                 DW Pantalla21, Pantalla22, Pantalla23, Pantalla24, Pantalla25, Pantalla26, Pantalla27, Pantalla28, Pantalla29, Pantalla30
                 DW Pantalla31, Pantalla32, Pantalla33, Pantalla34
+                DW Pantalla7x6_1, Pantalla7x6_2, Pantalla7x6_3, Pantalla7x6_4, Pantalla7x6_5, Pantalla7x6_6, Pantalla7x6_7, Pantalla7x6_8, Pantalla7x6_9, Pantalla7x6_10
+                DW Pantalla7x6_11, Pantalla7x6_12, Pantalla7x6_13, Pantalla7x6_14, Pantalla7x6_15, Pantalla7x6_16, Pantalla7x6_17, Pantalla7x6_18, Pantalla7x6_19, Pantalla7x6_20
 
 ; Numero de pantalla actual
 PANTALLA_NUM      DB 0
