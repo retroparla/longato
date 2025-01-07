@@ -4,7 +4,7 @@ import copy
 import random
 
 def Pathfinder(map, x, y, tileCounter, movs) :
-   global numSolutions, solutions
+   global numSolutions, solutions, numBloqueos
 
    blocked = True
 
@@ -100,8 +100,8 @@ def Pathfinder(map, x, y, tileCounter, movs) :
          Pathfinder( newMap, x, yy, tileCounter2, newMovs )                           
 
 
-   # if blocked : 
-   #    print("BLOCKED")
+   if blocked : 
+      numBloqueos = numBloqueos + 1
 
 def GetEmptyTiles(map) :
    count = 0
@@ -133,16 +133,16 @@ def GetEmptyTiles(map) :
 # A partir de un mapa vacio, coloca aleatoriamente X bloques
 # y busca alguna solucion posible.
 
-map = [[1,1,1,1,1,1,1,1,1],
-       [1,0,0,0,0,0,0,0,1],
-       [1,0,0,0,0,0,0,0,1],
-       [1,0,0,0,0,0,0,0,1],
-       [1,0,0,0,0,0,0,0,1],
-       [1,0,0,0,0,0,0,0,1],
-       [1,0,0,0,0,0,0,0,1],     
-       [1,1,1,1,1,1,1,1,1]]
+map = [[1,1,1,1,1,1,1,1,1,1],
+       [1,0,0,0,0,0,0,0,0,1],
+       [1,0,0,0,0,0,0,0,0,1],
+       [1,0,0,0,0,0,0,0,0,1],
+       [1,0,0,0,0,0,0,0,0,1],
+       [1,0,0,0,0,0,0,0,0,1],
+       [1,0,0,0,0,0,0,0,0,1],     
+       [1,1,1,1,1,1,1,1,1,1]]
 
-numBloques = 4
+numBloques = 8
 rows = len(map)
 cols = len(map[0])
 
@@ -166,6 +166,7 @@ while True :
             yInit = r
             tileCounter = GetEmptyTiles(randomMap) - 1
             numSolutions = 0
+            numBloqueos = 0
             newMap = copy.deepcopy(randomMap)
             newMap[yInit][xInit] = 1
             movs = []
@@ -174,9 +175,11 @@ while True :
             Pathfinder( newMap, xInit, yInit, tileCounter, movs )
 
             if numSolutions > 0 :
+               print()
                for i in randomMap :
                   print(i)
                print( "Posicion inicial: [", xInit, ",", yInit,"]: ")
                for row in solutions:
                   print( "Movimientos: ", len(row))
                   print(row)
+               print("Bloqueos: ", numBloqueos)
