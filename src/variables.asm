@@ -48,6 +48,12 @@ LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantal
                 DW Pantalla31, Pantalla32, Pantalla33, Pantalla34
                 DW Pantalla7x6_1, Pantalla7x6_2, Pantalla7x6_3, Pantalla7x6_4, Pantalla7x6_5, Pantalla7x6_6, Pantalla7x6_8, Pantalla7x6_9, Pantalla7x6_10
                 DW Pantalla7x6_11, Pantalla7x6_12, Pantalla7x6_13, Pantalla7x6_14, Pantalla7x6_15, Pantalla7x6_16, Pantalla7x6_17, Pantalla7x6_18, Pantalla7x6_19, Pantalla7x6_20
+                DW Pantalla8x6_1, Pantalla8x6_2, Pantalla8x6_3, Pantalla8x6_4, Pantalla8x6_5, Pantalla8x6_6, Pantalla8x6_7, Pantalla8x6_8, Pantalla8x6_9, Pantalla8x6_10
+                DW Pantalla8x6_11, Pantalla8x6_12, Pantalla8x6_13, Pantalla8x6_14, Pantalla8x6_15, Pantalla8x6_16, Pantalla8x6_17, Pantalla8x6_18, Pantalla8x6_19, Pantalla8x6_20
+                DW Pantalla9x6_1, Pantalla9x6_2, Pantalla9x6_3, Pantalla9x6_4, Pantalla9x6_5, Pantalla9x6_6, Pantalla9x6_7, Pantalla9x6_8, Pantalla9x6_9, Pantalla9x6_10
+                DW Pantalla9x6_11, Pantalla9x6_12, Pantalla9x6_13, Pantalla9x6_14, Pantalla9x6_15, Pantalla9x6_16, Pantalla9x6_17, Pantalla9x6_18, Pantalla9x6_19, Pantalla9x6_20
+                DW Pantalla10x6_1, Pantalla10x6_2, Pantalla10x6_3, Pantalla10x6_4, Pantalla10x6_5, Pantalla10x6_6
+
 
 ; Numero de pantalla actual
 PANTALLA_NUM      DB 0

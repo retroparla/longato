@@ -23,7 +23,7 @@ InicioCodigo:
 
    ; Puntero a la primera pantalla de la lista
    ld HL, (LISTA_PANTALLAS)
-   ;ld HL, Pantalla34
+   ;ld HL, Pantalla10x6_1
    ld (PANTALLA), HL   
 
    ; Marcador de numero de pantalla (en BCD)

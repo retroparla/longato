@@ -1,0 +1,272 @@
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 2 , 2 ]: 
+Movimientos:  21
+['RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT']
+Bloqueos:  117
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 4 , 2 ]: 
+Movimientos:  22
+['LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP']
+Movimientos:  22
+['LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP']
+Movimientos:  21
+['UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP']
+Movimientos:  21
+['UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP']
+Bloqueos:  109
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 9 , 3 ]: 
+Movimientos:  22
+['UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT']
+Bloqueos:  84
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 1, 0, 0, 0, 0, 1, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 3 , 4 ]: 
+Movimientos:  21
+['UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP']
+Bloqueos:  77
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 7 , 3 ]: 
+Movimientos:  17
+['LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP', 'LEFT']
+Bloqueos:  76
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 1, 1, 1, 0, 1, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 3 , 5 ]: 
+Movimientos:  18
+['RIGHT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP']
+Bloqueos:  75
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 2 , 3 ]: 
+Movimientos:  19
+['DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'DOWN']
+Bloqueos:  75
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 6 , 5 ]: 
+Movimientos:  21
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT']
+Movimientos:  22
+['DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT']
+Bloqueos:  75
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1]
+[1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 2 , 5 ]: 
+Movimientos:  22
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP']
+Bloqueos:  68
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 1, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 5 , 2 ]: 
+Movimientos:  23
+['RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT']
+Bloqueos:  66
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 8 , 5 ]: 
+Movimientos:  18
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP']
+Bloqueos:  62
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 2 , 5 ]: 
+Movimientos:  20
+['UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT']
+Bloqueos:  62
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 6 , 5 ]: 
+Movimientos:  22
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP']
+Bloqueos:  59
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 8 , 5 ]: 
+Movimientos:  20
+['DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'RIGHT']
+Bloqueos:  56
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 4 , 5 ]: 
+Movimientos:  21
+['DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'UP']
+Bloqueos:  56
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 6 , 5 ]: 
+Movimientos:  20
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP']
+Movimientos:  20
+['LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN']
+Bloqueos:  54
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1]
+[1, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 7 , 3 ]: 
+Movimientos:  21
+['RIGHT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT']
+Bloqueos:  53
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 3 , 3 ]: 
+Movimientos:  22
+['DOWN', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT']
+Bloqueos:  52
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 4 , 4 ]: 
+Movimientos:  19
+['RIGHT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT']
+Movimientos:  21
+['RIGHT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'LEFT', 'UP', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT']
+Bloqueos:  52
+
+
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+[1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1]
+[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+[1, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1]
+[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Posicion inicial: [ 8 , 5 ]: 
+Movimientos:  22
+['DOWN', 'RIGHT', 'UP', 'LEFT', 'DOWN', 'LEFT', 'UP', 'RIGHT', 'UP', 'LEFT', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'UP', 'RIGHT', 'DOWN', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'LEFT']
+Bloqueos:  52
