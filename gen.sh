@@ -2,7 +2,7 @@
 
 PALETA="17,26,25,24,15,16,0,3,19,2,4,5,6,7,8,9"
 
-# Genera el asm correspondiente a los sprites de Alvaro y Laura
+# Genera el asm correspondiente a los sprites del gato y los tiles des escenario
 img2cpc -fwp $PALETA -of asm -m 0 -o src/gTiles -abn -bn Tile -nt -h 32 -w 16 data/tiles.png
 img2cpc -fwp $PALETA -of asm -m 0 -o src/gGato -abn -bn Gato -nt -h 32 -w 16 data/gato.png
 

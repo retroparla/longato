@@ -17,6 +17,9 @@ InicioCodigo:
    ld A, 0  
    call ModoPantalla
 
+   ; Menu principal y espera pulsacion de tecla
+   call MenuPrincipal
+
    ; Primera pantalla 
    ld A, 0
    ld (PANTALLA_NUM), A
@@ -118,7 +121,9 @@ Loop_AvanzaPantalla:
    jp IniciaJuego
 
 
+INCLUDE "menu.asm"
 INCLUDE "graficos.asm"
+INCLUDE "texto.asm"
 INCLUDE "teclado.asm"
 INCLUDE "pantalla.asm"
 INCLUDE "marcador.asm"

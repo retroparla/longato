@@ -69,3 +69,6 @@ CONTADOR_FRAMES DB 0
 
 ; 0 si no hay tecla pulsada, 1 si hay tecla pulsada
 TECLA_PULSADA DB 0
+
+; Textos
+TEXTO_MENU DB "RETROPARLA",#FF

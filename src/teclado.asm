@@ -96,3 +96,21 @@ LeerTeclado_Fin:
    ld HL, TECLAS_PULSADAS
    ld (HL), D   ; Guarda estado de teclas en RAM
    ret
+
+
+; Comprueba si se ha pulsado una tecla.
+; El teclado se lee tantas veces como se especique
+; en el registro BC y luego sale de la rutina.
+; Si BC es cero, el teclado se lee indefinidamente (TO DO)
+; Salida: A = 0 si no se ha pulsado ninguna tecla.
+EsperaTecla:
+   call RellenaMapaTeclado
+   ld HL, MAPA_TECLADO     ; Inicio del array de teclas
+   ld B, 10     ; 10 lineas de teclado
+EsperaTecla_CompruebaFila:
+   ld A, (HL)
+   cp #FF      ; FF = ninguna tecla pulsada en esa fila
+   ret NZ
+   inc HL
+   djnz EsperaTecla_CompruebaFila
+   jr EsperaTecla
