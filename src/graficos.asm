@@ -308,10 +308,10 @@ PintaCabeza_CoordenadaXBucle:
 PintaCabeza_Parpadeo:
          ; En HL ya esta calculada la posicion de memoria de video
          ; Hacemos parpadear al gato segun CONTADOR_FRAMES
-         ; Gato_0 : CONTADOR_FRAMES < 242
-         ; Gato_7 : CONTADOR_FRAMES < 246
-         ; Gato_8 : CONTADOR_FRAMES < 250
-         ; Gato_7 : CONTADOR_FRAMES < 254
+         ; Gato_00 : CONTADOR_FRAMES < 242
+         ; Gato_07 : CONTADOR_FRAMES < 246
+         ; Gato_08 : CONTADOR_FRAMES < 250
+         ; Gato_07 : CONTADOR_FRAMES < 254
          ld A, (CONTADOR_FRAMES)
          cp 242
          jr C, PintaCabeza_OjosAbiertos
@@ -320,13 +320,13 @@ PintaCabeza_Parpadeo:
          cp 250
          jr C, PintaCabeza_OjosCerrados
 PintaCabeza_OjosSemiAbiertos:         
-         ld DE, Gato_7
+         ld DE, Gato_07
          jr PintaCabeza_Fin 
 PintaCabeza_OjosCerrados:
-         ld DE, Gato_8
+         ld DE, Gato_08
          jr PintaCabeza_Fin
 PintaCabeza_OjosAbiertos:
-         ld DE, Gato_0
+         ld DE, Gato_00
          jr PintaCabeza_Fin
 PintaCabeza_Fin:
          ld A, 32    ; Altura del sprite de la cabeza
@@ -342,23 +342,23 @@ PintaCabeza_Fin:
 ;
 ;  GATO_MUEVE     GATO_MUEVE_NEXT   SPRITE
 ;  ----------     ---------------   ------
-;  DIR_LEFT       DIR_LEFT          Gato_1
-;  DIR_RIGHT      DIR_RIGHT         Gato_1
+;  DIR_LEFT       DIR_LEFT          Gato_01
+;  DIR_RIGHT      DIR_RIGHT         Gato_01
 
-;  DIR_UP         DIR_UP            Gato_2
-;  DIR_DOWN       DIR_DOWN          Gato_2
+;  DIR_UP         DIR_UP            Gato_02
+;  DIR_DOWN       DIR_DOWN          Gato_02
 ;
-;  DIR_LEFT       DIR_DOWN          Gato_3
-;  DIR_UP         DIR_RIGHT         Gato_3
+;  DIR_LEFT       DIR_DOWN          Gato_03
+;  DIR_UP         DIR_RIGHT         Gato_03
 ;
-;  DIR_RIGHT      DIR_DOWN          Gato_4
-;  DIR_UP         DIR_LEFT          Gato_4
+;  DIR_RIGHT      DIR_DOWN          Gato_04
+;  DIR_UP         DIR_LEFT          Gato_04
 ;
-;  DIR_RIGHT      DIR_UP            Gato_5
-;  DIR_DOWN       DIR_LEFT          Gato_5
+;  DIR_RIGHT      DIR_UP            Gato_05
+;  DIR_DOWN       DIR_LEFT          Gato_05
 ;
-;  DIR_LEFT       DIR_UP            Gato_6
-;  DIR_DOWN       DIR_RIGHT         Gato_6
+;  DIR_LEFT       DIR_UP            Gato_06
+;  DIR_DOWN       DIR_RIGHT         Gato_06
 ; ***********************************************************
 PintaCuerpo:
          ld HL, #C000   ; Posicion inicial de pantalla
@@ -396,20 +396,20 @@ PintaCuerpo_FinBucle:
          ; El gato se mueve en linea recta
          cp DIR_LEFT    ; Se mueve hacia la izquierda?
          jr NZ, PintaCuerpo_Derecha
-         ld DE, Gato_1  ; Sprite del cuerpo horizontal
+         ld DE, Gato_01  ; Sprite del cuerpo horizontal
          jr PintaCuerpo_Fin
 PintaCuerpo_Derecha:
          cp DIR_RIGHT   ; Se mueve hacia la derecha?
          jr NZ, PintaCuerpo_Arriba
-         ld DE, Gato_1  ; Sprite del cuerpo horizontal
+         ld DE, Gato_01  ; Sprite del cuerpo horizontal
          jr PintaCuerpo_Fin
 PintaCuerpo_Arriba:
          cp DIR_UP      ; Se mueve hacia arriba?
          jr NZ, PintaCuerpo_Abajo
-         ld DE, Gato_2  ; Sprite del cuerpo vertical
+         ld DE, Gato_02  ; Sprite del cuerpo vertical
          jr PintaCuerpo_Fin
 PintaCuerpo_Abajo:
-         ld DE, Gato_2  ; Sprite del cuerpo vertical
+         ld DE, Gato_02  ; Sprite del cuerpo vertical
          jr PintaCuerpo_Fin
          ; El gato ha cambiado de direccion. Necesitamos calcular
          ; cual de las cuatro esquinas pintar a partir de la 
@@ -427,48 +427,48 @@ PintaCuerpo_Giro:
          ld A, B        ; A <- GATO_MUEVE
          cp DIR_UP
          jr Z, PintaCuerpo_GiroArribaDerecha
-         ; Giro Abajo->Derecha, sprite Gato_6
-         ld DE, Gato_6
+         ; Giro Abajo->Derecha, sprite Gato_06
+         ld DE, Gato_06
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroArribaDerecha:
-         ; Giro Arriba->Derecha, sprite Gato_3
-         ld DE, Gato_3
+         ; Giro Arriba->Derecha, sprite Gato_03
+         ld DE, Gato_03
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroArriba:
          ; Giro ?->Arriba
          ld A, B        ; A <- GATO_MUEVE
          cp DIR_RIGHT
          jr NZ, PintaCuerpo_GiroIzquierdaArriba
-         ; Giro Derecha->Arriba, sprite Gato_5
-         ld DE, Gato_5
+         ; Giro Derecha->Arriba, sprite Gato_05
+         ld DE, Gato_05
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroIzquierdaArriba
-         ; Giro Izquierda->Arriba, sprite Gato_6
-         ld DE, Gato_6
+         ; Giro Izquierda->Arriba, sprite Gato_06
+         ld DE, Gato_06
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroAbajo:
          ; Giro ?->Abajo
          ld A, B        ; A <- GATO_MUEVE
          cp DIR_RIGHT
          jr NZ, PintaCuerpo_GiroIzquierdaAbajo
-         ; Giro Derecha->Abajo, sprite Gato_4
-         ld DE, Gato_4
+         ; Giro Derecha->Abajo, sprite Gato_04
+         ld DE, Gato_04
          jr PintaCuerpo_Fin
-PintaCuerpo_GiroIzquierdaAbajo;
-         ; Giro Izquierda->Abajo, sprite Gato_3
-         ld DE, Gato_3
+PintaCuerpo_GiroIzquierdaAbajo:
+         ; Giro Izquierda->Abajo, sprite Gato_03
+         ld DE, Gato_03
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroIzquierda:
          ; Giro ?->Izquierda
          ld A, B        ; A <- GATO_MUEVE
          cp DIR_UP
          jr NZ, PintaCuerpo_GiroAbajoIzquierda
-         ; Giro Arriba->Izquierda, sprite Gato_4
-         ld DE, Gato_4
+         ; Giro Arriba->Izquierda, sprite Gato_04
+         ld DE, Gato_04
          jr PintaCuerpo_Fin
 PintaCuerpo_GiroAbajoIzquierda
-         ; Giro Abajo->Izquierda, sprite Gato_5
-         ld DE, Gato_5
+         ; Giro Abajo->Izquierda, sprite Gato_05
+         ld DE, Gato_05
 PintaCuerpo_Fin:
          ; En DE ya tenemos el sprite a pintar
          ld A, 32    ; Altura del sprite
@@ -499,3 +499,39 @@ ColorFondo:
          ld A, #03     
          call LimpiaPantalla
          ret
+
+
+; ***********************************************************
+; PintaBloque: pinta un bloque de 16x32
+; DE: posicion (X,Y)
+; BC: direccion del bloque
+; ***********************************************************
+PintaBloque:
+         push BC
+         ld HL, #C000   ; Posicion inicial de pantalla
+         ; Calculamos la posicion de memoria de video de la fila 
+         ; sumando #140xfila a la posicion inicial 
+         ld BC, #140
+         ld A, E        ; Coordenada Y
+PintaBloque_CoordenadaY:         
+         cp 0
+         jp Z, PintaBloque_CoordenadaX
+         add HL, BC     
+         dec A
+         jr PintaBloque_CoordenadaY
+PintaBloque_CoordenadaX:  
+         ; Calculamos el desplazamiento en la fila sumando 8xcolumna
+         ld BC, 8
+         ld A, D
+PintaBloque_CoordenadaXBucle:
+         cp 0
+         jp Z, PintaBloque_Fin
+         add HL, BC
+         dec A
+         jr PintaBloque_CoordenadaXBucle
+PintaBloque_Fin:
+         ; En HL ya esta calculada la posicion de memoria de video
+         pop DE      ; Direccion del bloque (push BC)
+         ld A, 32    ; Altura del sprite de la cabeza
+         call PintaBloque16
+         ret         

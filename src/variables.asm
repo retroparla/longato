@@ -70,5 +70,23 @@ CONTADOR_FRAMES DB 0
 ; 0 si no hay tecla pulsada, 1 si hay tecla pulsada
 TECLA_PULSADA DB 0
 
+; Animacion del gato en el menu principal. Son las coordenadas (X,Y)
+; por donde se va moviendo el gato a lo largo de la animacion (28 pasos)
+ANIM_MENU_X DB 0,1,2,3,4,5,6,7,8,9
+            DB 9,9,9,9,9
+            DB 8,7,6,5,4,3,2,1,0
+            DB 0,0,0,0
+ANIM_MENU_Y DB 0,0,0,0,0,0,0,0,0,0
+            DB 1,2,3,4,5
+            DB 5,5,5,5,5,5,5,5,5
+            DB 4,3,2,1
+; Grafico Gato_0x que va pintando en cada una de esas posiciones
+ANIM_MENU_CUERPO DB 1,1,1,1,1,1,1,1,1,4
+                 DB 2,2,2,2,5
+                 DB 1,1,1,1,1,1,1,1
+                 DB 6,2,2,2,2
+; 0 si la animacion borra el cuerpo, 1 si lo pinta
+ANIM_MENU_ESTADO DB 0
+
 ; Textos
-TEXTO_MENU DB "RETROPARLA",#FF
+TEXTO_MENU DB "LONGATO",#FF

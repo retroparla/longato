@@ -1,6 +1,9 @@
 ;; Data created with Img2CPC - (c) Retroworks - 2007-2017
-;; Tile Gato_0 - 16x32 pixels, 8x32 bytes.
-Gato_0:
+Gatotileset:
+DEFW Gato_00, Gato_01, Gato_02, Gato_03, Gato_04, Gato_05, Gato_06, Gato_07, Gato_08, Gato_09
+
+;; Tile Gato_00 - 16x32 pixels, 8x32 bytes.
+Gato_00:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
@@ -34,8 +37,8 @@ DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 
-;; Tile Gato_1 - 16x32 pixels, 8x32 bytes.
-Gato_1:
+;; Tile Gato_01 - 16x32 pixels, 8x32 bytes.
+Gato_01:
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
@@ -69,8 +72,8 @@ DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 
-;; Tile Gato_2 - 16x32 pixels, 8x32 bytes.
-Gato_2:
+;; Tile Gato_02 - 16x32 pixels, 8x32 bytes.
+Gato_02:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
@@ -104,8 +107,8 @@ DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 
-;; Tile Gato_3 - 16x32 pixels, 8x32 bytes.
-Gato_3:
+;; Tile Gato_03 - 16x32 pixels, 8x32 bytes.
+Gato_03:
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
@@ -139,8 +142,8 @@ DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #30, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 
-;; Tile Gato_4 - 16x32 pixels, 8x32 bytes.
-Gato_4:
+;; Tile Gato_04 - 16x32 pixels, 8x32 bytes.
+Gato_04:
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
 DEFB #0c, #0c, #0c, #0c, #0c, #0c, #0c, #0c
@@ -174,8 +177,8 @@ DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 
-;; Tile Gato_5 - 16x32 pixels, 8x32 bytes.
-Gato_5:
+;; Tile Gato_05 - 16x32 pixels, 8x32 bytes.
+Gato_05:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #0c
@@ -209,8 +212,8 @@ DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #0c
 
-;; Tile Gato_6 - 16x32 pixels, 8x32 bytes.
-Gato_6:
+;; Tile Gato_06 - 16x32 pixels, 8x32 bytes.
+Gato_06:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
@@ -244,8 +247,8 @@ DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 DEFB #30, #cc, #30, #cc, #30, #cc, #30, #cc
 
-;; Tile Gato_7 - 16x32 pixels, 8x32 bytes.
-Gato_7:
+;; Tile Gato_07 - 16x32 pixels, 8x32 bytes.
+Gato_07:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
@@ -279,8 +282,8 @@ DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 
-;; Tile Gato_8 - 16x32 pixels, 8x32 bytes.
-Gato_8:
+;; Tile Gato_08 - 16x32 pixels, 8x32 bytes.
+Gato_08:
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
 DEFB #cc, #cc, #cc, #cc, #cc, #cc, #cc, #cc
@@ -313,4 +316,39 @@ DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
 DEFB #c0, #c0, #c0, #c0, #c0, #c0, #c0, #c0
+
+;; Tile Gato_09 - 16x32 pixels, 8x32 bytes.
+Gato_09:
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
+DEFB #03, #03, #03, #03, #03, #03, #03, #03
 

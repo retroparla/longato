@@ -82,3 +82,7 @@ DIR_RIGHT      EQU 4
 
 ; Posicion del indicador de numero de pantalla
 POSICION_NUMERO_PANTALLA   EQU #C050
+
+; Numero de pasos de la animacion del menu principal
+; (numero de valores en ANIM_MENU_X y ANIM_MENU_Y)
+ANIM_MENU_FRAMES EQU 28

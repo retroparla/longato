@@ -104,13 +104,25 @@ LeerTeclado_Fin:
 ; Si BC es cero, el teclado se lee indefinidamente (TO DO)
 ; Salida: A = 0 si no se ha pulsado ninguna tecla.
 EsperaTecla:
+   push BC
    call RellenaMapaTeclado
    ld HL, MAPA_TECLADO     ; Inicio del array de teclas
    ld B, 10     ; 10 lineas de teclado
 EsperaTecla_CompruebaFila:
    ld A, (HL)
    cp #FF      ; FF = ninguna tecla pulsada en esa fila
-   ret NZ
+   jp NZ, EsperaTecla_Fin
    inc HL
    djnz EsperaTecla_CompruebaFila
-   jr EsperaTecla
+   pop BC
+   dec BC
+   ld A, B  ; BC = 0?
+   cp 0
+   jp NZ, EsperaTecla
+   ld A, C
+   cp 0
+   jp NZ, EsperaTecla
+   ret   ; Tecla no pulsada, A = 0
+EsperaTecla_Fin:
+   pop BC   ; Restaura la pila y sale con A != 0
+   ret
