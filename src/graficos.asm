@@ -478,12 +478,11 @@ PintaCuerpo_Fin:
 ; ***********************************************************
 ; ColorFondo: establece el fondo de pantalla segun el 
 ; numero de la pantalla actual sobre la lista COLORES_FONDO. 
-; Borra la pantalla y pone el borde en el mismo color.
+; A = indice sobre el array COLORES_FONDO
 ; ***********************************************************
 ColorFondo:
          ; Sacamos el color del fondo de la lista COLORES_FONDO
          ; usando los 3 bits menos significativos de PANTALLA_NUM
-         ld A, (PANTALLA_NUM)
          and %00000111
          ld HL, COLORES_FONDO
          ld D, 0
@@ -496,8 +495,6 @@ ColorFondo:
          ; El color del borde debe coincidir con el fondo de pantalla
          call ColorBorde
          ; Borramos la pantalla con el color de fondo
-         ld A, #03     
-         call LimpiaPantalla
          ret
 
 

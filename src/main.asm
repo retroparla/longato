@@ -38,7 +38,11 @@ IniciaJuego:
    di
 
    ; El color del fondo depende del numero de la pantalla
+   ld A, (PANTALLA_NUM)
    call ColorFondo
+   ; Borramos la pantalla con el color del fondo
+   ld A, #03     
+   call LimpiaPantalla
 
    ; Pinta la pantalla actual y la copia en el buffer
    ld DE, (PANTALLA)

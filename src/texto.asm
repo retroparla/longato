@@ -6,7 +6,7 @@ PintaTexto:
    cp #FF
    ret Z          ; Fin de cadena
 
-   sub 55
+   sub 54
 
    push BC
    push HL

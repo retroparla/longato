@@ -87,6 +87,14 @@ ANIM_MENU_CUERPO DB 1,1,1,1,1,1,1,1,1,4
                  DB 6,2,2,2,2
 ; 0 si la animacion borra el cuerpo, 1 si lo pinta
 ANIM_MENU_ESTADO DB 0
+; Numero de veces que se ha repetido la animacion
+ANIM_MENU_CICLOS DB 0
 
 ; Textos
-TEXTO_MENU DB "LONGATO",#FF
+TEXTO_MENU DB "LONGATO", #FF
+TEXTO_MENU_IDEA1 DB "@IDEA@@ORIGINAL@", #FF
+TEXTO_MENU_IDEA2 DB "@@MARTIN@MAGNI@@", #FF
+TEXTO_MENU_CPC1 DB "@@VERSION@@CPC@@", #FF
+TEXTO_MENU_CPC2 DB "@@@RETROPARLA@@@", #FF
+TEXTO_MENU_PULSA1 DB "@@@@@@@@@@@@@@@@", #FF
+TEXTO_MENU_PULSA2 DB "PULSA@UNA@TECLA", #FF
