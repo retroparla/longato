@@ -98,3 +98,7 @@ TEXTO_MENU_CPC1 DB "@@VERSION@@CPC@@", #FF
 TEXTO_MENU_CPC2 DB "@@@RETROPARLA@@@", #FF
 TEXTO_MENU_PULSA1 DB "@@@@@@@@@@@@@@@@", #FF
 TEXTO_MENU_PULSA2 DB "PULSA@UNA@TECLA", #FF
+TEXTO_SALIR_JUEGO DB "@@[SALIR@S",'\',"N]@@", #FF
+
+; Buffer de memoria usado para guardar el fondo al pintar el texto de salir del juego
+BUFFER_PANTALLA DS 80*16   ; 80 bytes por linea * 16 lineas

@@ -65,12 +65,17 @@ LeerTeclado_SPACE:
    inc HL      ; Fila 5: SPACE
    ld A, (HL)
    bit KEY_SPACE_MASK, A
-   jp NZ, LeerTeclado_JOY_FIRE
+   jp NZ, LeerTeclado_ESC
    set KEY_FIRE, D
-LeerTeclado_JOY_FIRE:
+LeerTeclado_ESC:
    inc HL      ; Fila 6
    inc HL      ; Fila 7
-   inc HL      ; Fila 8
+   inc HL      ; Fila 8: ESC
+   ld A, (HL)
+   bit KEY_ESC_MASK, A
+   jp NZ, LeerTeclado_JOY_FIRE
+   set KEY_ESCAPE, D   
+LeerTeclado_JOY_FIRE:
    inc HL      ; Fila 9: JOYSTICK, JUGADOR 2
    ld A, (HL)
    bit KEY_JOY_FIRE_MASK, A
@@ -125,4 +130,30 @@ EsperaTecla_CompruebaFila:
    ret   ; Tecla no pulsada, A = 0
 EsperaTecla_Fin:
    pop BC   ; Restaura la pila y sale con A != 0
+   ret
+
+
+; Lee una unica fila de teclado.
+; Entrada: A = fila a leer (#40 a #49)
+; Salida: A = bits de las teclas de esa fila
+; 0 no pulsada, 1 pulsada
+LeerFilaTeclado:
+   ld D,0
+   ld BC, #F782 ; PPI port A out /C out 
+   out (C), C 
+   ld BC, #F40E ; Select Ay reg 14 on ppi port A 
+   out (C), C 
+   ld BC, #F6C0 ; This value is an AY index (R14) 
+   out (C), C 
+   out (C), D ; Validate!! out (c),0
+   ld BC, #F792 ; PPI port A in/C out 
+   out (C), C 
+   dec B 
+   out (C), A ; Send KbdLine on reg 14 AY through ppi port A
+   ld B, #F4 ; Read ppi port A 
+   in A, (C) ; e.g. AY R14 (AY port A) 
+   ld BC, #F782 ; PPI port A out / C out 
+   out (C), C 
+   dec B ; Reset PPI Write 
+   out (C), D ; out (c),0
    ret

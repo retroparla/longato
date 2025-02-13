@@ -133,9 +133,20 @@ Interrupcion1_CompruebaArriba:
 Interrupcion1_CompruebaAbajo:
       ; Abajo?
       bit KEY_DOWN, D
-      jr Z, Interrupcion1_GuardaTecla
+      jr Z, Interrupcion1_CompruebaEscape
       ld A, DIR_DOWN
       ld (GATO_MUEVE_NEXT), A
+      jr Interrupcion1_GuardaTecla
+
+Interrupcion1_CompruebaEscape:
+      ; ESC?
+      bit KEY_ESCAPE, D
+      jr Z, Interrupcion1_GuardaTecla
+      pop AF      ; Restauramos la pila y confirmamos salida
+      pop BC
+      pop DE
+      pop HL      
+      jp ReinciarJuego
 
 Interrupcion1_GuardaTecla:
 
