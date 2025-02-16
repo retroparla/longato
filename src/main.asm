@@ -26,7 +26,6 @@ InicioCodigo:
 
    ; Puntero a la primera pantalla de la lista
    ld HL, (LISTA_PANTALLAS)
-   ;ld HL, Pantalla10x6_1
    ld (PANTALLA), HL   
 
    ; Marcador de numero de pantalla (en BCD)
@@ -95,6 +94,10 @@ Loop:
    jr Loop
 
 Loop_AvanzaPantalla:
+   ; Hemos terminado el juego?
+   ld A, (PANTALLA_NUM)
+   cp ULTIMA_PANTALLA   
+   jp Z, JuegoTerminado    ; Si!!!
 
    ; Incrementa el marcador
    ld A, (PANTALLA_NUM_BCD)

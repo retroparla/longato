@@ -45,14 +45,13 @@ PANTALLA    DW Pantalla1
 LISTA_PANTALLAS DW Pantalla1, Pantalla2, Pantalla3, Pantalla4, Pantalla5, Pantalla6, Pantalla7, Pantalla8, Pantalla9, Pantalla10
                 DW Pantalla11, Pantalla12, Pantalla13, Pantalla14, Pantalla15, Pantalla16, Pantalla17, Pantalla18, Pantalla19, Pantalla20
                 DW Pantalla21, Pantalla22, Pantalla23, Pantalla24, Pantalla25, Pantalla26, Pantalla27, Pantalla28, Pantalla29, Pantalla30
-                DW Pantalla31, Pantalla32, Pantalla33, Pantalla34
-                DW Pantalla7x6_1, Pantalla7x6_2, Pantalla7x6_3, Pantalla7x6_4, Pantalla7x6_5, Pantalla7x6_6, Pantalla7x6_8, Pantalla7x6_9, Pantalla7x6_10
-                DW Pantalla7x6_11, Pantalla7x6_12, Pantalla7x6_13, Pantalla7x6_14, Pantalla7x6_15, Pantalla7x6_16, Pantalla7x6_17, Pantalla7x6_18, Pantalla7x6_19, Pantalla7x6_20
-                DW Pantalla8x6_1, Pantalla8x6_2, Pantalla8x6_3, Pantalla8x6_4, Pantalla8x6_5, Pantalla8x6_6, Pantalla8x6_7, Pantalla8x6_8, Pantalla8x6_9, Pantalla8x6_10
-                DW Pantalla8x6_11, Pantalla8x6_12, Pantalla8x6_13, Pantalla8x6_14, Pantalla8x6_15, Pantalla8x6_16, Pantalla8x6_17, Pantalla8x6_18, Pantalla8x6_19, Pantalla8x6_20
-                DW Pantalla9x6_1, Pantalla9x6_2, Pantalla9x6_3, Pantalla9x6_4, Pantalla9x6_5, Pantalla9x6_6, Pantalla9x6_7, Pantalla9x6_8, Pantalla9x6_9, Pantalla9x6_10
-                DW Pantalla9x6_11, Pantalla9x6_12, Pantalla9x6_13, Pantalla9x6_14, Pantalla9x6_15, Pantalla9x6_16, Pantalla9x6_17, Pantalla9x6_18, Pantalla9x6_19, Pantalla9x6_20
-                DW Pantalla10x6_1, Pantalla10x6_2, Pantalla10x6_3, Pantalla10x6_4, Pantalla10x6_5, Pantalla10x6_6
+                DW Pantalla31, Pantalla32, Pantalla33, Pantalla34, Pantalla35, Pantalla36, Pantalla37, Pantalla38, Pantalla39, Pantalla40
+                DW Pantalla41, Pantalla42, Pantalla43, Pantalla44, Pantalla45, Pantalla46, Pantalla47, Pantalla48, Pantalla49, Pantalla50
+                DW Pantalla51, Pantalla52, Pantalla53, Pantalla54, Pantalla55, Pantalla56, Pantalla57, Pantalla58, Pantalla59, Pantalla60
+                DW Pantalla61, Pantalla62, Pantalla63, Pantalla64, Pantalla65, Pantalla66, Pantalla67, Pantalla68, Pantalla69, Pantalla70
+                DW Pantalla71, Pantalla72, Pantalla73, Pantalla74, Pantalla75, Pantalla76, Pantalla77, Pantalla78, Pantalla79, Pantalla80
+                DW Pantalla81, Pantalla82, Pantalla83, Pantalla84, Pantalla85, Pantalla86, Pantalla87, Pantalla88, Pantalla89, Pantalla90
+                DW Pantalla91, Pantalla92, Pantalla93, Pantalla94, Pantalla95, Pantalla96, Pantalla97, Pantalla98, Pantalla99, Pantalla100
 
 
 ; Numero de pantalla actual
@@ -99,6 +98,9 @@ TEXTO_MENU_CPC2 DB "@@@RETROPARLA@@@", #FF
 TEXTO_MENU_PULSA1 DB "@@@@@@@@@@@@@@@@", #FF
 TEXTO_MENU_PULSA2 DB "PULSA@UNA@TECLA", #FF
 TEXTO_SALIR_JUEGO DB "@@[SALIR@S",'\',"N]@@", #FF
+TEXTO_FIN_JUEGO1  DB "@^FELICIDADES_", #FF
+TEXTO_FIN_JUEGO2  DB "@^LO@HAS@HECHO", #FF
+TEXTO_FIN_JUEGO3  DB "@MIAUUUU@BIEN_", #FF
 
 ; Buffer de memoria usado para guardar el fondo al pintar el texto de salir del juego
 BUFFER_PANTALLA DS 80*16   ; 80 bytes por linea * 16 lineas

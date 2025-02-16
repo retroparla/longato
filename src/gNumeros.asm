@@ -1,6 +1,6 @@
 ;; Data created with Img2CPC - (c) Retroworks - 2007-2017
 Numerotileset:
-DEFW Numero_00, Numero_01, Numero_02, Numero_03, Numero_04, Numero_05, Numero_06, Numero_07, Numero_08, Numero_09, Numero_10, Numero_11, Numero_12, Numero_13, Numero_14, Numero_15, Numero_16, Numero_17, Numero_18, Numero_19, Numero_20, Numero_21, Numero_22, Numero_23, Numero_24, Numero_25, Numero_26, Numero_27, Numero_28, Numero_29, Numero_30, Numero_31, Numero_32, Numero_33, Numero_34, Numero_35, Numero_36, Numero_37, Numero_38, Numero_39
+DEFW Numero_00, Numero_01, Numero_02, Numero_03, Numero_04, Numero_05, Numero_06, Numero_07, Numero_08, Numero_09, Numero_10, Numero_11, Numero_12, Numero_13, Numero_14, Numero_15, Numero_16, Numero_17, Numero_18, Numero_19, Numero_20, Numero_21, Numero_22, Numero_23, Numero_24, Numero_25, Numero_26, Numero_27, Numero_28, Numero_29, Numero_30, Numero_31, Numero_32, Numero_33, Numero_34, Numero_35, Numero_36, Numero_37, Numero_38, Numero_39, Numero_40, Numero_41
 
 ;; Tile Numero_00 - 8x16 pixels, 4x16 bytes.
 Numero_00:
@@ -761,4 +761,42 @@ DEFB #03, #cc, #a1, #03
 DEFB #03, #cc, #a1, #03
 DEFB #03, #f0, #a1, #03
 DEFB #03, #f0, #a1, #03
+
+;; Tile Numero_40 - 8x16 pixels, 4x16 bytes.
+Numero_40:
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #52, #f0, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #52, #f0, #03
+DEFB #03, #52, #f0, #03
+
+;; Tile Numero_41 - 8x16 pixels, 4x16 bytes.
+Numero_41:
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #52, #f0, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #46, #d8, #03
+DEFB #03, #52, #f0, #03
+DEFB #03, #52, #f0, #03
 

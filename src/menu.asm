@@ -222,3 +222,50 @@ ReiniciaJuego_CompruebaNo:
    ld (#39), HL      ; 0038 JP Int0
    ei    ; Restaura interrupciones
    jp Loop     ; Vuelve al bucle principal
+
+
+; Hemos pasado la ultima pantalla! Mostramos el mensaje de
+; final de juego y volvemos al menu principal
+JuegoTerminado:
+   di    ; Paramos el bucle de interrupciones
+
+   ld A, 3
+   call ColorFondo
+   ; Borramos la pantalla con el color del fondo
+   ld A, #03     
+   call LimpiaPantalla
+
+   ; "¡FELICIDADES!"
+   ld HL, #C230 + 8
+   ld BC, TEXTO_FIN_JUEGO1
+   call PintaTexto
+
+   ; "¡LO HAS HECHO"
+   ld HL, #C3C0 + 8
+   ld BC, TEXTO_FIN_JUEGO2
+   call PintaTexto
+
+   ; "MIAUUU BIEN!"
+   ld HL, #C500 + 8
+   ld BC, TEXTO_FIN_JUEGO3
+   call PintaTexto
+
+JuegoTerminado_Bucle:
+   ; Si hay alguna tecla pulsada, esperamos que se despulse
+   ; (por si el jugador se ha dejado pulsada la tecla
+   ; del ultimo movimiento y se queda sin ver el final!)
+
+   ld B, 0
+   ld C, 1   ; Numero de veces que comprueba el teclado
+   call EsperaTecla
+   cp 0        ; Ninguna tecla pulsada
+   jp NZ, JuegoTerminado_Bucle
+
+   ; Ahora si, esperamos la pulsacion de una tecla para salir 
+   ld B, 0
+   ld C, 255   ; Numero de veces que comprueba el teclado
+   call EsperaTecla
+   cp 0        ; Ninguna tecla pulsada
+   jp Z, JuegoTerminado_Bucle
+
+   jp InicioCodigo   ; Reinciamos el juego
