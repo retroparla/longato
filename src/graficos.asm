@@ -28,52 +28,7 @@ ColoresPaleta_Loop:
       djnz ColoresPaleta_Loop
       ret
 
-; ***********************************************************
-; TablaScanlines: inicializa la tabla con la direccion
-; de memoria de cada linea de pantalla para acelerar
-; la conversion de coordenadas X, Y a memoria de video
-; ***********************************************************
-TablaScanlines:
-   ld IX, TABLA_SCANLINES  ; Inicio de la tabla
-   ld HL, MEM_VIDEO        ; Primera linea
-   ld A, LINEAS_POR_PANTALLA ; Contador sobre la tabla
-TablaScanlines_Bucle:
-   ld (IX+0), L
-   ld (IX+1), H
-   inc IX
-   inc IX
-   ld BC, #800             ; Siguiente linea
-   add HL, BC              
-   jr NC, TablaScanlines_SigLinea   
-   ld BC, #C050
-   add HL, BC
-TablaScanlines_SigLinea:
-   dec A
-   jr NZ, TablaScanlines_Bucle
-   ret
-
-; ***********************************************************
-; CoordenadasVideo: transforma las coordenadas X (0..79),
-; Y (0..199) a posicion en memoria de video (C000...FFFF)
-; usando la tabla TABLA_SCANLINES
-; D: coordenada X (0..79)
-; E: coordenada Y (0..199)
-; HL: posicion correspondiente en memoria de pantalla
-; ***********************************************************
-CoordenadasVideo:
-   ld HL, TABLA_SCANLINES  ; HL apunta al inicio de la tabla
-   ld B, 0
-   ld C, E                 ; Coordenada Y en BC
-   add HL, BC
-   add HL, BC              ; HL apunta a TABLA_SCANLINES[Y*2] (words, no bytes)
-   ld C, D                 ; Coordenada X en BC
-   ld E, (HL)              ; LSB de la direccion del inicio de linea (little endian)
-   inc HL
-   ld D, (HL)              ; MSB de la direccion del inicio de linea 
-   ex DE, HL               ; Intercambiamos registros
-   add HL, BC              ; Sumamos la coordenada X
-   ret
-   
+  
 ; ***********************************************************
 ; ModoPantalla: establece el modo grafico
 ; A = modo (0, 1 o 2)
@@ -178,47 +133,6 @@ PintaBloque8_SiguienteLinea
          jp NZ, PintaBloque8
          ret   
 
-
-
-; ***********************************************************
-; PintaBloque8Doble: pinta un bloque de 8 pixels de ancho
-; duplicando cada pixel en horizontal y vertical
-; HL: destino en memoria de video
-; DE: origen del sprite
-; A: altura del bloque (8 para tiles, 16 para sprites)
-; Modifica: DE, BC, HL, A
-; ***********************************************************
-PintaBloque8Doble:
-         push DE     ; Guarda el inicio de la linea del sprite para pintarla dos veces
-         ex DE, HL   ; HL origen del sprite, DE destino en pantalla
-         ldi
-         ldi
-         ldi
-         ldi
-         ld BC, #7FC ; Primer pixel de la siguiente linea (#800 - 4 bytes) 
-         ex DE, HL   ; Ahora, destino en memoria de video en HL
-         add HL, BC
-         jp NC, PintaBloque8Doble_DuplicaLinea
-         ld BC, #C050
-         add HL, BC
-PintaBloque8Doble_DuplicaLinea:
-         pop DE      ; Recupera el inicio de la linea (en el sprite)
-         ex DE, HL   ; HL origen del sprite, DE destino en pantalla
-PintaBloque8Doble_Linea2:
-         ldi
-         ldi
-         ldi
-         ldi
-         ld BC, #7FC ; Primer pixel de la siguiente linea (#800 - 4 bytes) 
-         ex DE, HL   ; Ahora, destino en memoria de video en HL
-         add HL, BC
-         jp NC, PintaBloque8Doble_SiguienteLinea
-         ld BC, #C050
-         add HL, BC
-PintaBloque8Doble_SiguienteLinea
-         dec A
-         jp NZ, PintaBloque8Doble
-         ret   
 
 
 ; ***********************************************************

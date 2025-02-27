@@ -14,10 +14,12 @@ InicioCodigo:
    ld B, 16
    call ColoresPaleta
 
+   ; Modo 0
    ld A, 0  
    call ModoPantalla
 
-   ; Menu principal y espera pulsacion de tecla
+   ; Mostramos el menu principal con el gato dando vueltas
+   ; y esperamos a que el jugador pulse una tecla
    call MenuPrincipal
 
    ; Primera pantalla 
